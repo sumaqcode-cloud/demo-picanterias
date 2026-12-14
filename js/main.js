@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // --- Actualizar año actual en el footer ---
     const footerYear = document.querySelector(".footer-bottom p");
     if (footerYear) {
-        footerYear.innerHTML = `© ${new Date().getFullYear()} ${config.business.name}. Todos los derechos reservados.`;
+        footerYear.innerHTML = `© ${new Date().getFullYear()} ${config.business.name}. Negocio ficticio de demostración.`;
     }
 
     // --- Renderizar la carta desde la configuración ---
